@@ -116,4 +116,14 @@ var (
 	ErrKBNotDir        = web.NewErr(http.StatusOK, 10904, "err-kb-not-dir")
 	ErrKBDirNotEmpty   = web.NewErr(http.StatusOK, 10905, "err-kb-dir-not-empty")
 	ErrKBAlreadyExists = web.NewErr(http.StatusOK, 10906, "err-kb-already-exists")
+
+	// 角色权限管理
+	ErrRoleNotFound              = web.NewErr(http.StatusOK, 11001, "err-role-not-found")
+	ErrRoleAlreadyExists         = web.NewErr(http.StatusOK, 11002, "err-role-already-exists")
+	ErrCannotCreateSuperAdminRole = web.NewErr(http.StatusOK, 11003, "err-cannot-create-super-admin-role")
+	ErrCannotModifySuperAdminRole = web.NewErr(http.StatusOK, 11004, "err-cannot-modify-super-admin-role")
+	ErrCannotDeleteSuperAdminRole = web.NewErr(http.StatusOK, 11005, "err-cannot-delete-super-admin-role")
+	ErrInvalidRoleName           = web.NewErr(http.StatusOK, 11006, "err-invalid-role-name")
+	ErrUserNotFound              = web.NewErr(http.StatusOK, 11007, "err-user-not-found")
+	ErrLoginBlocked              = web.NewErr(http.StatusOK, 11008, "err-login-blocked")
 )
